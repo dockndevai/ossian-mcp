@@ -9,6 +9,9 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Changed
 - Routine dependency maintenance: `npm audit` (moderate+ runtime, high+ overall) reported 0 vulnerabilities — nothing to fix this pass. Took in-range patch bumps for `@types/node` (26.6.6 → 26.6.11) and `vitest` (5.1.1 → 5.1.2). No feature or behavior changes.
 
+### Maintenance
+- Weekly dependency/security maintenance: `npm audit fix` bumped the transitive `cross-spawn` 7.0.6 → 7.1.2, resolving GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f (critical, `npm audit` now reports 0 vulnerabilities for both runtime and dev). No direct dependency changed; `npm outdated` reported nothing else in range to bump.
+
 ## [0.3.1] - 2026-11-23
 
 ### Security
